@@ -1,0 +1,23 @@
+#! /bin/sh
+
+KERNEL_V="$(uname -r)"
+#location of the modules
+MODULE_DIR="/lib/modules/$KERNEL_V/extra"
+
+case "$1" in
+    start)
+    #load the listed modules
+    	cd $MODULE_DIR
+        /usr/sbin/aesdi2c_load || exit 1
+        ;;
+    stop)
+    #unload the listed modules
+        cd $MODULE_DIR
+        /usr/sbin/aesdi2c_unload || exit 1
+        ;;
+    *)    
+      echo "Usage: $0 {start|stop}"
+    exit 1
+esac
+
+exit 0
