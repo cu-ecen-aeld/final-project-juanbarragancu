@@ -21,7 +21,7 @@ I will be using a Raspberry Pi 4 B and a BME280 sensor to log the environmental 
 
 ## Open Source Projects Used
 
-I used the [Bose SensorApi](https://github.com/boschsensortec/BME280_SensorAPI) opensource project
+I used the [Bosch SensorApi](https://github.com/boschsensortec/BME280_SensorAPI) opensource project
 
 ## Previously Discussed Content
 
